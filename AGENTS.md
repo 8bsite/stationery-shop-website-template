@@ -14,14 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__menu` `.menu` `.menu__close`
-  - `section-script:paper`: `.pa-tab` `.pa-detail` `.pa-stack`
-  - `section-script:visit`: `.vi-form` `.vi-status`
-  - `scene-script:shelves`: `.sh-row`
-  - `scene-script:press`: `.pr-stage` `.pr-row` `.pr-step`
-  - `scene-script:visit`: `.vi-mark`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `27 Ash Row,` is 11, `Edinburgh.` is 10, `Quire` is 5.
 - The address heading in the visit section is two spans with style="--len:N" (11 and 10 characters), and the footer wordmark has style="--len:5": update the numbers when the text changes.
 - The paper library tabs and panels are linked by ids (pa-tab-1 to pa-panel-1, and so on) and by order to the four photos in the stack; keep the four in step when adding or removing a paper.
@@ -40,7 +33,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Choose Pocket, Choose Desk and Choose Studio buttons in the club section: now #visit; owner's target: your subscription checkout links, one per tier.
 - Book a place links on the three evening cards: now #visit; owner's target: your booking or ticket page for each workshop.
 - Phone and email links in the questions, visit and footer sections: now a tel: link and a mailto: link with placeholder numbers; owner's target: your real phone number and email address.
-- The form in `#visit` (fields `name`, `email`, `topic`, `message`) sends nothing; `section-script:visit` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#visit` (fields `name`, `email`, `topic`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Quire (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (22, Unsplash: opening 1, shelves 5, paper 4, arrivals 4, press 4, evenings 3, visit 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
