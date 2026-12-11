@@ -1,0 +1,12 @@
+/* scene:club: from the HTML version's <style data-8b-part="scene:club"> block */
+@layer template.scenes {
+[data-8b-live] #club .cl-tiers > .cl-tier { animation-name: club-tier-fold; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; transform-origin: 50% 0%; }
+@keyframes club-tier-fold { 0% { transform: perspective(1300px) rotateX(-68deg); } 100% { transform: perspective(1300px) rotateX(0deg); } }
+@media (min-width: 901px) {
+  [data-8b-live] #club .cl-tiers { view-timeline: --club-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #club .cl-tiers > .cl-tier { animation-timeline: --club-t1; animation-range: cover calc(6vh + 9.6923vh * var(--i)) cover calc(40.6154vh + 9.6923vh * var(--i)); }
+}
+@media (max-width: 900px) {
+  [data-8b-live] #club .cl-tiers > .cl-tier { view-timeline: --club-item block; view-timeline-inset: 0; animation-timeline: --club-item; animation-range: cover 4vh cover 42vh; }
+}
+}

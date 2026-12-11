@@ -1,0 +1,104 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+.m-text { font-family: var(--font-2); font-size: 17px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-text-2 { font-family: var(--font-1); font-size: clamp(44px, 13.2vw, 128px); font-weight: 500; line-height: 0.92; letter-spacing: -0.055em; text-transform: none; font-style: normal; }
+
+.m-text-3 { font-family: var(--font-1); font-size: clamp(36px, 5.4vw, 74px); font-weight: 500; line-height: 0.98; letter-spacing: -0.045em; text-transform: none; font-style: normal; }
+
+.m-text-4 { font-family: var(--font-1); font-size: clamp(22px, 2.2vw, 30px); font-weight: 500; line-height: 1.12; letter-spacing: -0.03em; text-transform: none; font-style: normal; }
+
+.m-text-5 { font-family: var(--font-2); font-size: 13px; font-weight: 500; line-height: 1.3; letter-spacing: 0.06em; text-transform: uppercase; font-style: normal; }
+
+.m-text-6 { font-family: var(--font-2); font-size: clamp(18px, 1.5vw, 21px); font-weight: 400; line-height: 1.45; letter-spacing: -0.01em; text-transform: none; font-style: normal; }
+
+.m-tone { color: var(--color-3); }
+
+.m-tone-2 { color: var(--color-8); }
+
+.m-btn { display: inline-flex; gap: 2px; text-decoration: none; color: var(--color-2); font-family: var(--font-2); font-size: 16px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; text-transform: none; font-style: normal; border: 0; padding: 0; background: none; cursor: pointer; border-radius: var(--radius-1); }
+.m-btn__label, .m-btn__arrow {
+  display: flex; align-items: center; height: 40px; border-radius: var(--radius-1);
+  background: var(--color-5) linear-gradient(var(--color-2), var(--color-2)) no-repeat 0 0 / 0% 100%;
+  transition: background-size .5s cubic-bezier(.6, 0, .2, 1), color .3s;
+}
+.m-btn__label { padding: 0 14px; white-space: nowrap; }
+.m-btn__arrow { justify-content: center; width: 40px; transition-delay: .07s; }
+@media (hover: hover) {
+  .m-btn:hover .m-btn__label, .m-btn:hover .m-btn__arrow { background-size: 100% 100%; color: var(--color-1); }
+}
+
+.m-btn-2 { display: flex; width: 100%; border: 0; padding: 0; cursor: pointer; color: var(--color-2); font-family: var(--font-2); font-size: 16px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; text-transform: none; font-style: normal; border-radius: var(--radius-1); background: none; }
+.m-btn-2__label { flex: 1; display: flex; justify-content: center; align-items: center; height: 48px; border-radius: var(--radius-1); background: var(--color-5) linear-gradient(var(--color-2), var(--color-2)) no-repeat 0 0 / 0% 100%; transition: background-size .5s cubic-bezier(.6, 0, .2, 1), color .3s; }
+@media (hover: hover) { .m-btn-2:hover .m-btn-2__label { background-size: 100% 100%; color: var(--color-1); } }
+
+.m-btn-3 { display: flex; gap: 2px; text-decoration: none; color: var(--color-2); font-family: var(--font-2); font-size: 16px; font-weight: 500; line-height: 1.2; letter-spacing: -0.01em; text-transform: none; font-style: normal; border-radius: var(--radius-1); }
+.m-btn-3__label, .m-btn-3__arrow {
+  display: flex; align-items: center; min-height: 48px; border-radius: var(--radius-1);
+  background: var(--color-5) linear-gradient(var(--color-2), var(--color-2)) no-repeat 0 0 / 0% 100%;
+  transition: background-size .7s cubic-bezier(.6, 0, .2, 1), color .3s;
+}
+.m-btn-3__label { flex: 1; padding: 8px 14px; }
+.m-btn-3__arrow { flex: none; justify-content: center; width: 48px; transition-delay: .1s; }
+@media (hover: hover) {
+  .m-btn-3:hover .m-btn-3__label, .m-btn-3:hover .m-btn-3__arrow { background-size: 100% 100%; color: var(--color-1); }
+}
+
+.m-link {
+  display: inline; color: inherit; text-decoration: none; font-family: var(--font-2); font-size: 16px; font-weight: 500; line-height: 1.4; letter-spacing: -0.01em; text-transform: none; font-style: normal;
+  padding-bottom: 2px;
+  background:
+    linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0% 1px,
+    linear-gradient(color-mix(in srgb, currentColor 30%, transparent), color-mix(in srgb, currentColor 30%, transparent)) no-repeat 0 100% / 100% 1px;
+  transition: background-size .5s cubic-bezier(.6, 0, .2, 1);
+}
+@media (hover: hover) { .m-link:hover { background-size: 100% 1px, 100% 1px; } }
+
+.m-link-2 {
+  display: inline-block; color: var(--color-3); text-decoration: none; font-family: var(--font-2); font-size: 15px; font-weight: 400; line-height: 1.3; letter-spacing: -0.01em; text-transform: none; font-style: normal;
+  padding-bottom: 2px;
+  background: linear-gradient(var(--color-2), var(--color-2)) no-repeat 0 100% / 0% 1px;
+  transition: background-size .5s cubic-bezier(.6, 0, .2, 1), color .3s;
+}
+@media (hover: hover) { .m-link-2:hover { color: var(--color-2); background-size: 100% 1px; } }
+
+.m-icon {
+  display: inline-grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; cursor: pointer; color: var(--color-2); border-radius: var(--radius-1);
+  background: var(--color-5) linear-gradient(var(--color-2), var(--color-2)) no-repeat 0 100% / 100% 0%;
+  transition: background-size .45s cubic-bezier(.6, 0, .2, 1), color .3s;
+}
+@media (hover: hover) { .m-icon:hover { background-size: 100% 100%; color: var(--color-1); } }
+
+.m-btn-4 { display: inline-flex; gap: 2px; text-decoration: none; color: var(--color-1); font-family: var(--font-2); font-size: 16px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; text-transform: none; font-style: normal; border-radius: var(--radius-1); }
+.m-btn-4__label, .m-btn-4__arrow {
+  display: flex; align-items: center; height: 40px; border-radius: var(--radius-1);
+  background: var(--color-2) linear-gradient(var(--color-1), var(--color-1)) no-repeat 0 0 / 0% 100%;
+  transition: background-size .5s cubic-bezier(.6, 0, .2, 1), color .3s;
+}
+.m-btn-4__label { padding: 0 14px; white-space: nowrap; }
+.m-btn-4__arrow { justify-content: center; width: 40px; transition-delay: .07s; }
+@media (hover: hover) {
+  .m-btn-4:hover .m-btn-4__label, .m-btn-4:hover .m-btn-4__arrow { background-size: 100% 100%; color: var(--color-2); }
+}
+.m-surface { background: var(--color-4); color: var(--color-2); border-radius: var(--radius-2); }
+
+.m-surface-2 { position: relative; isolation: isolate; overflow: clip; background: var(--color-2); color: var(--color-1); border-radius: var(--radius-3); }
+.m-surface-2::before, .m-surface-2::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none; aspect-ratio: 1; border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--color-1) 9%, transparent);
+}
+.m-surface-2::before { width: 120%; right: -62%; top: -10%; }
+.m-surface-2::after { width: 90%; right: -50%; top: 18%; }
+
+.m-surface-3 { background: var(--color-6); color: var(--color-1); border-radius: var(--radius-2); }
+
+.m-badge { display: inline-flex; align-items: center; gap: 7px; padding: 6px 9px; border-radius: 6px; background: var(--color-1); color: var(--color-2); font-family: var(--font-2); font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: 0.06em; text-transform: uppercase; font-style: normal; }
+.m-badge::before { content: ""; width: 7px; height: 7px; border-radius: 1px; background: var(--color-5); }
+
+.m-field { display: grid; gap: 8px; }
+.m-field__label { font-family: var(--font-2); font-size: 14px; font-weight: 500; line-height: 1.3; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-field__control { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid transparent; border-radius: var(--radius-1); background: var(--color-4); color: var(--color-2); font-family: var(--font-2); font-size: 16px; font-weight: 400; line-height: 1.4; }
+.m-field__control::placeholder { color: var(--color-3); }
+.m-field__control:focus-visible { outline: 2px solid var(--color-2); outline-offset: 2px; }
+textarea.m-field__control { min-height: 140px; resize: vertical; }
+}

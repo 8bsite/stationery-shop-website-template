@@ -1,0 +1,30 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+  #faq { display: grid; grid-template-columns: 5fr 7fr; gap: 32px clamp(24px, 4vw, 64px); align-items: start; padding: clamp(64px, 8vw, 120px) var(--space-1); }
+  #faq .fq-side { position: sticky; top: 88px; display: grid; gap: 20px; }
+  #faq .fq-side .m-text { color: var(--color-3); max-width: 34ch; }
+  #faq .fq-list { border-top: 1px solid var(--color-7); }
+  #faq .fq-item { position: relative; }
+  #faq .fq-item summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; cursor: pointer; list-style: none; }
+  #faq .fq-item summary::-webkit-details-marker { display: none; }
+  #faq .fq-icon {
+    position: relative; flex: none; width: 32px; height: 32px; border-radius: var(--radius-1);
+    background: var(--color-4) linear-gradient(var(--color-2), var(--color-2)) no-repeat 0 100% / 100% 0%;
+    transition: background-size .45s cubic-bezier(.6, 0, .2, 1);
+  }
+  #faq .fq-icon::before, #faq .fq-icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; background: var(--color-2); translate: -50% -50%; transition: rotate .4s ease, background-color .3s; }
+  #faq .fq-icon::after { rotate: 90deg; }
+  #faq .fq-item[open] .fq-icon::after { rotate: 0deg; }
+  @media (hover: hover) {
+    #faq .fq-item summary:hover .fq-icon { background-size: 100% 100%; }
+    #faq .fq-item summary:hover .fq-icon::before, #faq .fq-item summary:hover .fq-icon::after { background-color: var(--color-1); }
+  }
+  #faq .fq-answer { max-width: 60ch; padding: 0 52px 26px 0; color: var(--color-3); }
+  #faq .fq-rule { position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--color-7); }
+  #faq .fq-side a { white-space: nowrap; }
+  @media (max-width: 767px) {
+    #faq { grid-template-columns: minmax(0, 1fr); }
+    #faq .fq-side { position: static; }
+    #faq .fq-answer { padding-right: 0; }
+  }
+}

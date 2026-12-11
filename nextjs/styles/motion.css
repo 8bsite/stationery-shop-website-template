@@ -1,0 +1,18 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@property --motion-ink-k { syntax: "<number>"; inherits: false; initial-value: 0; }
+@layer template.scenes {
+[data-8b-live] { --motion-ink-ground: var(--color-1); --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; transform: none; transform-origin: 0% 50%; }
+[data-8b-live] [data-8b-motion~="rule"].is-in { animation-play-state: running; }
+@keyframes motion-rule-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+[data-8b-live] .m-surface { --motion-ink-ground: var(--color-4); }
+[data-8b-live] .m-surface-2 { --motion-ink-ground: var(--color-2); }
+[data-8b-live] .m-surface-3 { --motion-ink-ground: var(--color-6); }
+[data-8b-live] [data-8b-motion~="ink"] { position: relative; timeline-scope: --motion-ink; --motion-ink-span: calc(min(var(--n, 1) - 1, 1) + .5); }
+[data-8b-live] [data-8b-motion~="ink"]::before { content: ""; position: absolute; inset: 0; pointer-events: none; view-timeline: --motion-ink block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="ink"] .w { --motion-ink-at: calc(var(--i) / max(var(--n) - 1, 1) / var(--motion-ink-span)); color: color-mix(in srgb, var(--motion-ink-ground) calc(76% * var(--motion-ink-k)), currentColor); animation: motion-ink linear both; animation-timeline: --motion-ink; animation-range: entry calc(10vh + (30vh + 50%) * var(--motion-ink-at)) entry calc(10vh + (30vh + 50%) * (var(--motion-ink-at) + .5 / var(--motion-ink-span))); }
+@keyframes motion-ink { 0% { --motion-ink-k: 1; } 100% { --motion-ink-k: 0; } }
+[data-8b-live] [data-8b-motion~="drift"] { view-timeline: --motion-drift block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="drift"] > :first-child { animation: motion-drift linear both; animation-timeline: --motion-drift; animation-range: cover 0% cover calc(50% - 5vh); transform: none; }
+@keyframes motion-drift { 0% { translate: 0 -7%; } 100% { translate: 0 0; } }
+}

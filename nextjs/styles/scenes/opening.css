@@ -1,0 +1,7 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+[data-8b-live] #opening .op-photo img { animation: opening-pan-b 6s ease-in-out infinite alternate; }
+[data-8b-live] #opening .op-tile--a .op-photo img { animation-name: opening-pan-a; animation-duration: 7s; }
+@keyframes opening-pan-a { from { transform: scale(1.18) translateY(-6%); } to { transform: scale(1.18) translateY(6%); } }
+@keyframes opening-pan-b { from { transform: scale(1.16) translateX(-7%); } to { transform: scale(1.16) translateX(7%); } }
+}

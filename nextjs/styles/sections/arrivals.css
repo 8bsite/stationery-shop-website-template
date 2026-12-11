@@ -1,0 +1,22 @@
+/* section:arrivals: from the HTML version's <style data-8b-part="section:arrivals"> block */
+@layer template.sections {
+  #arrivals { padding: clamp(96px, 12vw, 168px) var(--space-1) clamp(64px, 8vw, 120px); overflow-x: clip; }
+  #arrivals .ar-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 560px) minmax(0, 1fr); gap: var(--space-1) clamp(24px, 4vw, 56px); align-items: start; }
+  #arrivals .ar-side { position: sticky; top: 96px; display: grid; gap: 22px; justify-items: start; }
+  #arrivals .ar-note { color: var(--color-3); max-width: 32ch; }
+  #arrivals .ar-list { display: grid; gap: clamp(56px, 7vw, 96px); padding-bottom: 8vh; }
+  #arrivals .ar-card { display: grid; gap: 16px; }
+  #arrivals .ar-shot { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-2); background: var(--color-4); }
+  #arrivals .ar-shot img { width: 100%; height: 100%; object-fit: cover; }
+  #arrivals .ar-meta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; align-items: baseline; }
+  #arrivals .ar-price { justify-self: end; }
+  #arrivals .ar-maker, #arrivals .ar-date { color: var(--color-3); }
+  #arrivals .ar-date { justify-self: end; }
+  @media (max-width: 1023px) {
+    #arrivals .ar-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+  }
+  @media (max-width: 767px) {
+    #arrivals .ar-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    #arrivals .ar-side { position: static; }
+  }
+}

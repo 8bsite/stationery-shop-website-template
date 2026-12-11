@@ -1,0 +1,29 @@
+/* scene:arrivals: from the HTML version's <style data-8b-part="scene:arrivals"> block */
+@layer template.scenes {
+@media (min-width: 768px) {
+[data-8b-live] #arrivals .ar-side { top: 88px; }
+}
+@media (max-width: 767px) {
+[data-8b-live] #arrivals .ar-side { top: 72px; }
+}
+[data-8b-live] #arrivals .ar-list > .ar-card, [data-8b-live] #arrivals .ar-list > .ar-card > .ar-shot > img { animation-timeline: --arrivals-item; animation-range: cover 0% cover calc(50% - 2vh); animation-fill-mode: both; transform: none; }
+[data-8b-live] #arrivals .ar-list > .ar-card { view-timeline: --arrivals-item block; view-timeline-inset: 0; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #arrivals .ar-list > .ar-card > .ar-shot > img { animation-name: arrivals-figure-ar-shot-img-scale; animation-timing-function: linear; }
+@keyframes arrivals-li-ar-card-translate-d { 0% { translate: -150px 0px; } 100% { translate: 0px 0px; } }
+@keyframes arrivals-li-ar-card-translate-m { 0% { translate: -60px 0px; } 100% { translate: 0px 0px; } }
+@keyframes arrivals-li-ar-card-rotate-d { 0% { rotate: -9deg; } 100% { rotate: 0deg; } }
+@keyframes arrivals-li-ar-card-rotate-m { 0% { rotate: -3.6deg; } 100% { rotate: 0deg; } }
+@keyframes arrivals-figure-ar-shot-img-scale { 0% { scale: 1.16; } 100% { scale: 1; } }
+@keyframes arrivals-li-ar-card-translate-2-d { 0% { translate: 150px 0px; } 100% { translate: 0px 0px; } }
+@keyframes arrivals-li-ar-card-translate-2-m { 0% { translate: 60px 0px; } 100% { translate: 0px 0px; } }
+@keyframes arrivals-li-ar-card-rotate-2-d { 0% { rotate: 9deg; } 100% { rotate: 0deg; } }
+@keyframes arrivals-li-ar-card-rotate-2-m { 0% { rotate: 3.6deg; } 100% { rotate: 0deg; } }
+@media (min-width: 768px) {
+  [data-8b-live] #arrivals .ar-list > li:nth-of-type(2n+1) { animation-name: arrivals-li-ar-card-translate-d, arrivals-li-ar-card-rotate-d; }
+  [data-8b-live] #arrivals .ar-list > li:nth-of-type(2n+2) { animation-name: arrivals-li-ar-card-translate-2-d, arrivals-li-ar-card-rotate-2-d; }
+}
+@media (max-width: 767px) {
+  [data-8b-live] #arrivals .ar-list > li:nth-of-type(2n+1) { animation-name: arrivals-li-ar-card-translate-m, arrivals-li-ar-card-rotate-m; }
+  [data-8b-live] #arrivals .ar-list > li:nth-of-type(2n+2) { animation-name: arrivals-li-ar-card-translate-2-m, arrivals-li-ar-card-rotate-2-m; }
+}
+}

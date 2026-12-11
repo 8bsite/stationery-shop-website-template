@@ -1,0 +1,33 @@
+/* scene:visit: from the HTML version's <style data-8b-part="scene:visit"> block */
+@layer template.scenes {
+  [data-8b-live] #visit .vi-twin { position: absolute; inset: 0; z-index: 0; color: var(--color-5); pointer-events: none; }
+  [data-8b-live] #visit .vi-mark > .vi-address:not(.vi-twin) { position: relative; z-index: 1; }
+}
+@layer template.scenes {
+[data-8b-live] #visit { timeline-scope: --visit-t1; }
+[data-8b-live] #visit .vi-mark { view-timeline: --visit-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #visit-title > span:nth-of-type(-n+2), [data-8b-live] #visit .vi-twin > span { animation-timeline: --visit-t1; animation-range: cover 4vh cover calc(95.2381% - 52.1905vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #visit .vi-twin { animation-name: visit-div-vi-mark-h2-m-text-3-translate, visit-div-vi-mark-h2-m-text-3-opacity; animation-timeline: --visit-t1; animation-range: cover 4vh cover calc(95.2381% - 52.1905vh), cover 4vh cover calc(100% - 55vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1), linear; animation-fill-mode: both; transform: none; }
+@keyframes visit-span-vi-line-translate-d { 0% { translate: 10vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-span-vi-line-translate-m { 0% { translate: 7vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-span-vi-line-translate-2-d { 0% { translate: -10vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-span-vi-line-translate-2-m { 0% { translate: -7vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-div-vi-mark-span-vi-line-translate-d { 0% { translate: 15vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-div-vi-mark-span-vi-line-translate-m { 0% { translate: 10.5vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-div-vi-mark-span-vi-line-translate-2-d { 0% { translate: -15vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-div-vi-mark-span-vi-line-translate-2-m { 0% { translate: -10.5vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes visit-div-vi-mark-h2-m-text-3-translate { 0% { translate: -14px 12px; } 100% { translate: 0px 0px; } }
+@keyframes visit-div-vi-mark-h2-m-text-3-opacity { 0% { opacity: 1; } 80.9524% { opacity: 1; } 81.6667% { opacity: 0.8917; } 83.3333% { opacity: 0.6699; } 85% { opacity: 0.4884; } 86.6667% { opacity: 0.343; } 88.3333% { opacity: 0.2298; } 90% { opacity: 0.1447; } 91.6667% { opacity: 0.0837; } 93.3333% { opacity: 0.0429; } 95% { opacity: 0.0181; } 95.2476% { opacity: 0.0155; } 96.6667% { opacity: 0.0054; } 98.3333% { opacity: 0.0007; } 100% { opacity: 0; } }
+@media (min-width: 768px) {
+  [data-8b-live] #visit-title > span:nth-of-type(1) { animation-name: visit-span-vi-line-translate-d; }
+  [data-8b-live] #visit-title > span:nth-of-type(2) { animation-name: visit-span-vi-line-translate-2-d; }
+  [data-8b-live] #visit .vi-twin > span:nth-child(1) { animation-name: visit-div-vi-mark-span-vi-line-translate-d; }
+  [data-8b-live] #visit .vi-twin > span:nth-child(2) { animation-name: visit-div-vi-mark-span-vi-line-translate-2-d; }
+}
+@media (max-width: 767px) {
+  [data-8b-live] #visit-title > span:nth-of-type(1) { animation-name: visit-span-vi-line-translate-m; }
+  [data-8b-live] #visit-title > span:nth-of-type(2) { animation-name: visit-span-vi-line-translate-2-m; }
+  [data-8b-live] #visit .vi-twin > span:nth-child(1) { animation-name: visit-div-vi-mark-span-vi-line-translate-m; }
+  [data-8b-live] #visit .vi-twin > span:nth-child(2) { animation-name: visit-div-vi-mark-span-vi-line-translate-2-m; }
+}
+}

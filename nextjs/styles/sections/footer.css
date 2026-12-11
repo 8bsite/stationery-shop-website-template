@@ -1,0 +1,14 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+  #footer { padding: 0 var(--space-1) var(--space-1); }
+  #footer .ft-panel { display: grid; gap: clamp(32px, 4vw, 56px); padding: clamp(28px, 4.4vw, 60px) clamp(20px, 4.4vw, 60px) clamp(20px, 3vw, 36px); }
+  #footer .ft-word { line-height: .8; font-size: min(34vw, calc((100vw - 2 * var(--space-1) - 2 * clamp(20px, 4.4vw, 60px)) / (var(--len) * 0.48))); }
+  #footer .ft-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px var(--space-1); }
+  #footer .ft-col { position: relative; display: grid; gap: 14px; align-content: start; padding-top: 16px; }
+  #footer .ft-rule { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: color-mix(in srgb, var(--color-1) 18%, transparent); }
+  #footer .ft-label, #footer .ft-tag { color: var(--color-8); }
+  #footer .ft-col ul { display: grid; gap: 8px; }
+  #footer .ft-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; color: var(--color-8); }
+  #footer :focus-visible { outline-color: var(--color-5); }
+  @media (max-width: 767px) { #footer .ft-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+}

@@ -1,0 +1,26 @@
+/* section:visit: from the HTML version's <style data-8b-part="section:visit"> block */
+@layer template.sections {
+  #visit { padding: clamp(64px, 8vw, 120px) var(--space-1) clamp(48px, 6vw, 96px); overflow-x: clip; }
+  #visit .vi-mark { position: relative; margin-bottom: clamp(40px, 5vw, 72px); }
+  #visit .vi-address { line-height: .9; }
+  #visit .vi-line { display: block; white-space: nowrap; font-size: min(24vw, calc((100vw - 2 * var(--space-1)) / (var(--len) * 0.5))); }
+  #visit .vi-body { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px var(--space-1); }
+  #visit .vi-info { grid-column: 1 / span 6; display: grid; gap: 32px; align-content: start; }
+  #visit .vi-shot { position: relative; margin: 0; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius-2); background: var(--color-4); }
+  #visit .vi-shot img { position: absolute; left: 0; top: -6%; width: 100%; height: 112%; object-fit: cover; }
+  #visit .vi-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px var(--space-1); }
+  #visit .vi-facts dt { color: var(--color-3); margin-bottom: 8px; }
+  #visit .vi-facts dd { display: grid; gap: 4px; }
+  #visit .vi-form { grid-column: 8 / span 5; display: grid; gap: 18px; align-self: start; padding: clamp(20px, 2.4vw, 32px); }
+  #visit .vi-form .m-field__control { background: var(--color-1); }
+  #visit .vi-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px var(--space-1); }
+  #visit .vi-status { padding: 12px 14px; border-radius: var(--radius-1); background: var(--color-5); }
+  #visit .vi-status[hidden] { display: none; }
+  @media (max-width: 900px) {
+    #visit .vi-body { grid-template-columns: minmax(0, 1fr); }
+    #visit .vi-info, #visit .vi-form { grid-column: 1; }
+  }
+  @media (max-width: 520px) {
+    #visit .vi-facts, #visit .vi-pair { grid-template-columns: minmax(0, 1fr); }
+  }
+}

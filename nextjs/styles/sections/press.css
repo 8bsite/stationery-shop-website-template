@@ -1,0 +1,20 @@
+/* section:press: from the HTML version's <style data-8b-part="section:press"> block */
+@layer template.sections {
+  #press { padding: clamp(64px, 8vw, 120px) 0; }
+  #press .pr-row { display: grid; gap: clamp(36px, 5vw, 64px); }
+  #press .pr-intro { display: grid; gap: 22px; justify-items: start; max-width: 760px; padding: 0 var(--space-1); }
+  #press .pr-intro .m-text-6 { color: var(--color-3); max-width: 42ch; }
+  #press .pr-track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-1); padding: 0 var(--space-1); }
+  #press .pr-step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; border-radius: var(--radius-2); background: var(--color-4); }
+  #press .pr-shot { position: relative; margin: 0; min-height: 320px; overflow: hidden; }
+  #press .pr-shot img { position: absolute; top: 0; left: -6%; width: 112%; height: 100%; object-fit: cover; }
+  #press .pr-copy { display: grid; align-content: space-between; gap: 28px; padding: clamp(20px, 2.4vw, 32px); }
+  #press .pr-copy > div { display: grid; gap: 14px; }
+  #press .pr-num { color: var(--color-3); }
+  #press .pr-copy .m-text { color: var(--color-3); }
+  @media (max-width: 767px) {
+    #press .pr-track { grid-template-columns: minmax(0, 1fr); }
+    #press .pr-step { grid-template-columns: minmax(0, 1fr); }
+    #press .pr-shot { min-height: 0; aspect-ratio: 4 / 3; }
+  }
+}

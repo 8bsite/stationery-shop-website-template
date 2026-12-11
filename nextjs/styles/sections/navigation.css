@@ -1,0 +1,33 @@
+/* section:navigation: from the HTML version's <style data-8b-part="section:navigation"> block */
+@layer template.sections {
+  #navigation { position: fixed; inset: 0 0 auto 0; z-index: 40; }
+  #navigation .nav__bar {
+    display: flex; align-items: center; gap: 14px; height: 64px; padding: 0 var(--space-1);
+    background: var(--color-1); transition: transform .5s cubic-bezier(.3, .7, .2, 1);
+  }
+  #navigation[data-hidden] .nav__bar { transform: translateY(-100%); }
+  #navigation .nav__logo { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-family: var(--font-1); font-weight: 500; font-size: 25px; line-height: 1; letter-spacing: -0.05em; }
+  #navigation .nav__mark { position: relative; width: 22px; height: 18px; border-radius: 2px; background: var(--color-2); }
+  #navigation .nav__mark::after { content: ""; position: absolute; left: 4px; right: 4px; top: 8px; height: 2px; background: var(--color-5); }
+  #navigation .nav__pill { margin-left: 18px; padding: 6px 14px; border-radius: var(--radius-1); background: var(--color-4); }
+  #navigation .nav__pill ul { display: flex; gap: 18px; }
+  #navigation .nav__pill .m-link-2 { background-image: linear-gradient(var(--color-2), var(--color-2)); }
+  #navigation .nav__cta { margin-left: auto; }
+  #navigation .nav__menu { display: none; }
+  #navigation .menu { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 32px; padding: 20px var(--space-1) 32px; background: var(--color-2); color: var(--color-1); overflow-y: auto; }
+  #navigation .menu[hidden] { display: none; }
+  #navigation .menu__top { display: flex; justify-content: space-between; align-items: center; }
+  #navigation .menu__word { font-family: var(--font-1); font-weight: 500; font-size: 25px; letter-spacing: -0.05em; }
+  #navigation .menu__links { display: grid; gap: 6px; }
+  #navigation .menu__links a { font-family: var(--font-1); font-weight: 500; font-size: 40px; line-height: 1.1; letter-spacing: -0.04em; text-decoration: none; }
+  #navigation .menu :focus-visible { outline-color: var(--color-5); }
+  #navigation .menu__foot { margin-top: auto; color: var(--color-8); }
+  @media (max-width: 1023px) {
+    #navigation .nav__pill { display: none; }
+    #navigation .nav__menu { display: inline-grid; }
+  }
+  @media (max-width: 380px) {
+    #navigation .nav__bar { gap: 8px; }
+    #navigation .nav__cta .m-btn__label { padding: 0 10px; }
+  }
+}

@@ -1,0 +1,24 @@
+/* scene:evenings: from the HTML version's <style data-8b-part="scene:evenings"> block */
+@layer template.scenes {
+[data-8b-live] #evenings .ev-cards { view-timeline: --evenings-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #evenings .ev-cards > .ev-card { animation-timeline: --evenings-t1; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #evenings .ev-cards > li:first-of-type { animation-timing-function: linear; }
+[data-8b-live] #evenings .ev-cards > li:nth-of-type(1) { animation-name: evenings-li-m-surface-translate; }
+[data-8b-live] #evenings .ev-cards > .ev-card > .ev-shot > img { animation-name: evenings-figure-ev-shot-img-translate; animation-timeline: --evenings-t1; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes evenings-li-m-surface-translate { 0% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 100% { translate: 0px 0px; } }
+@keyframes evenings-li-m-surface-translate-2-d { 0% { translate: 0px 130px; } 100% { translate: 0px 0px; } }
+@keyframes evenings-li-m-surface-translate-2-m { 0% { translate: 0px 58.5px; } 100% { translate: 0px 0px; } }
+@keyframes evenings-li-m-surface-translate-3-d { 0% { translate: 0px 260px; } 100% { translate: 0px 0px; } }
+@keyframes evenings-li-m-surface-translate-3-m { 0% { translate: 0px 117px; } 100% { translate: 0px 0px; } }
+@keyframes evenings-figure-ev-shot-img-translate { 0% { translate: 0px var(--evenings-figure-ev-shot-img-translate-from-2, -5%); } 100% { translate: 0px 0px; } }
+@media (min-width: 901px) {
+  [data-8b-live] #evenings .ev-cards > .ev-card, [data-8b-live] #evenings .ev-cards > .ev-card > .ev-shot > img { animation-range: cover 0% cover calc(50% - 8vh); }
+  [data-8b-live] #evenings .ev-cards > li:nth-of-type(2) { animation-name: evenings-li-m-surface-translate-2-d; }
+  [data-8b-live] #evenings .ev-cards > li:nth-of-type(3) { animation-name: evenings-li-m-surface-translate-3-d; }
+}
+@media (max-width: 900px) {
+  [data-8b-live] #evenings .ev-cards > .ev-card, [data-8b-live] #evenings .ev-cards > .ev-card > .ev-shot > img { animation-range: cover 0% cover 70vh; }
+  [data-8b-live] #evenings .ev-cards > li:nth-of-type(2) { animation-name: evenings-li-m-surface-translate-2-m; }
+  [data-8b-live] #evenings .ev-cards > li:nth-of-type(3) { animation-name: evenings-li-m-surface-translate-3-m; }
+}
+}

@@ -1,0 +1,27 @@
+/* scene:press: from the HTML version's <style data-8b-part="scene:press"> block */
+@layer template.scenes {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-8b-live] #press { padding: 0; }
+    [data-8b-live] #press .pr-stage { height: 100svh; overflow: clip; display: flex; align-items: center; }
+    [data-8b-live] #press .pr-row { display: flex; width: max-content; gap: var(--space-1); padding: 40px var(--space-1) 0; align-items: stretch; }
+    [data-8b-live] #press .pr-intro { width: min(36vw, 480px); padding: 0 24px 0 0; align-content: center; }
+    [data-8b-live] #press .pr-track { display: flex; gap: var(--space-1); padding: 0; }
+    [data-8b-live] #press .pr-step { width: min(64vw, 820px); height: min(66svh, 520px); }
+    [data-8b-live] #press .pr-shot { min-height: 0; }
+    @media (max-width: 767px) {
+      [data-8b-live] #press .pr-row { padding-top: 56px; }
+      [data-8b-live] #press .pr-intro { width: 84vw; padding: 0; }
+      [data-8b-live] #press .pr-step { width: 84vw; height: min(74svh, 620px); grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+      [data-8b-live] #press .pr-shot { aspect-ratio: auto; }
+    }
+  }
+}
+@layer template.scenes {
+[data-8b-live] #press .pr-stage-room { view-timeline: --press-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #press .pr-stage { position: sticky; top: 0%; }
+[data-8b-live] #press .pr-stage-room > .pr-stage-room-space { height: var(--press-travel, 0px); }
+[data-8b-live] #press .pr-row { animation-name: press-row; animation-timeline: --press-t1; animation-range: contain 0px contain var(--press-travel, 1px); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #press .pr-shot img { animation-name: press-shot; animation-timeline: --press-t1; animation-range: contain var(--press-shot-in, 0px) contain var(--press-shot-out, 1px); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes press-row { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--press-travel, 0px)) 0px; } }
+@keyframes press-shot { 0% { translate: var(--press-shot-from, -10%) 0px; } 100% { translate: var(--press-shot-to, 0%) 0px; } }
+}

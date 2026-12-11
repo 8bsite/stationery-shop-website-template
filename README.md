@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my shop: name, address, hours, shelves, papers with prices, new arrivals, makers, made-to-order printing, subscription tiers, workshop dates, how people reserve>. Replace the Ash Row address, hours, prices and dates first. Keep the gate script in the head, the section ids, the data-8b-* attributes, the classes AGENTS.md lists, five shelf rows with five photos, three evening cards, four paper tabs and each --len; add no animation library. Ask me for missing facts; never invent prices or dates.
 ```
 
-[Vibe coding this with Claude Code](https://8b.com/templates/for-claude-code/), Cursor or Codex starts with facts only the shop has: address, hours, papers and prices, makers, print runs, subscription tiers and workshop dates. The agent should replace the Ash Row address first and set each --len to the new line's character count, then rewrite the shelves, the four paper tabs and the Thursday cards. It keeps the section ids and the AGENTS.md classes, and never invents prices or dates.
+Vibe coding this template in Cursor, Codex or Claude Code, as with other [Claude website templates](https://8b.com/templates/for-claude-code/), starts with facts only the shop has: address, hours, papers and prices, makers, print runs, subscription tiers and workshop dates. The agent should replace the Ash Row address first and set each --len to the new line's character count, then rewrite the shelves, the four paper tabs and the Thursday cards. It keeps the section ids and the AGENTS.md classes, and never invents prices or dates.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=stationery-shop-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -62,10 +62,10 @@ No agent? Click **[Use this template](https://github.com/new?template_name=stati
 ## Questions
 
 **Is this a free stationery template I can print?**  
-No. It is a website, not printable letterhead or notebook pages. It is free to use, though: one index.html, [shelves to workshops on one page](https://8b.com/templates/one-page/), under the MIT licence with no build step, so it works as a stationery template free download for a shop site.
+No. It is a website, not printable letterhead or notebook pages. It is free to use, though: one index.html, a [one page website](https://8b.com/templates/one-page/) from shelves to workshops, under the MIT licence with no build step, so it works as a stationery template free download for a shop site.
 
 **Can it work as a stationery ecommerce website template?**  
-Only as a showcase so far. There is no cart, checkout or payment script: the hold, print order, subscription and booking buttons all point to the contact form. Replace each with your shop, checkout or booking link, one per tier and per workshop.
+Only as a showcase so far. There is no cart, checkout or payment script: the hold, print order, subscription and booking buttons all point to the contact form. Replace each with your shop, checkout or booking link, one per tier and per workshop. The repository's nextjs folder also holds a [vibe coding Next.js template](https://8b.com/templates/nextjs-for-ai-agents/) of this shop, which the agent reads through its AGENTS.md.
 
 **Where does the Ask the shop form send its messages?**  
 Nowhere yet. The form checks the name, email and message, clears itself and shows a thank-you line, but sends nothing. Connect Formspree or Netlify Forms with the steps in AGENTS.md, or delete the form and keep the email link. Edit the thank-you line, which promises a reply within one working day.
@@ -78,6 +78,15 @@ It suits a shop that mixes browsing, a monthly parcel and teaching evenings; a s
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/stationery-shop-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

@@ -1,0 +1,54 @@
+/* section:opening: from the HTML version's <style data-8b-part="section:opening"> block */
+@layer template.sections {
+  #opening { position: relative; overflow-x: clip; }
+  #opening .op-first {
+    position: relative; isolation: isolate; background: var(--color-1);
+    min-height: 100svh; display: flex; flex-direction: column; gap: 12px;
+    padding: 112px var(--space-1) var(--space-1);
+  }
+  #opening .op-title { padding-bottom: clamp(16px, 2.6vw, 34px); }
+  #opening .op-line, #opening .op-line__in { display: block; }
+  #opening .op-bento { flex: 1; min-height: 230px; display: grid; grid-template-columns: 36fr 22fr 40fr; gap: var(--space-1); }
+  #opening .op-tile { position: relative; margin: 0; min-height: 0; }
+  #opening .op-tile__in { height: 100%; }
+  #opening .op-card { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: clamp(20px, 2.3vw, 30px); }
+  #opening .op-card__lead { max-width: 20ch; }
+  #opening .op-card__foot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; padding-top: 14px; border-top: 1px solid var(--color-7); }
+  #opening .op-card__hours { color: var(--color-3); }
+  #opening .op-photo { position: relative; overflow: hidden; border-radius: var(--radius-1); background: var(--color-4); }
+  #opening .op-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  #opening .op-second {
+    position: relative; margin: 0 var(--space-1); min-height: 100svh;
+    display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto 1fr; gap: 28px var(--space-1);
+    padding: clamp(28px, 4.4vw, 60px); border-radius: var(--radius-3); background: var(--color-5); color: var(--color-2);
+  }
+  #opening .op-statement { grid-column: 1 / span 10; max-width: 19ch; }
+  #opening .op-story { grid-column: 1 / span 5; align-self: end; display: grid; gap: 22px; max-width: 44ch; }
+  #opening .op-story__links { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
+  #opening .op-shot { grid-column: 7 / span 6; align-self: end; position: relative; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius-2); }
+  #opening .op-shot img { position: absolute; left: 0; top: -6%; width: 100%; height: 112%; object-fit: cover; }
+  @media (prefers-reduced-motion: no-preference) {
+    #opening .op-line__in { animation: op-rise .95s cubic-bezier(.2, .75, .2, 1) backwards; }
+    #opening .op-line:nth-child(2) .op-line__in { animation-delay: .07s; }
+    #opening .op-tile__in { animation: op-rise-tile .9s cubic-bezier(.2, .75, .2, 1) backwards; }
+    #opening .op-tile:nth-child(2) .op-tile__in { animation-delay: .09s; }
+    #opening .op-tile:nth-child(3) .op-tile__in { animation-delay: .18s; }
+    @keyframes op-rise { from { transform: translateY(.32em); } }
+    @keyframes op-rise-tile { from { transform: translateY(36px); } }
+  }
+  @media (max-width: 767px) {
+    #opening .op-first { padding-top: 84px; gap: 10px; }
+    #opening .op-bento { grid-template-columns: 1fr 1fr; grid-template-rows: auto minmax(150px, 1fr); gap: 10px; }
+    #opening .op-tile--card { grid-column: 1 / -1; }
+    #opening .op-card { gap: 14px; }
+    #opening .op-second { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; align-content: start; padding: 28px 20px; }
+    #opening .op-statement, #opening .op-story, #opening .op-shot { grid-column: 1; }
+  }
+  #opening { padding-top: calc(64px + var(--space-1)); }
+  @media (min-width: 768px) { #opening .op-story { align-self: start; } }
+  @media (prefers-reduced-motion: no-preference) {
+    #opening .op-second, #opening .op-statement, #opening .op-story { animation: op-rise-tile .9s cubic-bezier(.2, .75, .2, 1) backwards; }
+    #opening .op-statement { animation-delay: .08s; }
+    #opening .op-story { animation-delay: .16s; }
+  }
+}
