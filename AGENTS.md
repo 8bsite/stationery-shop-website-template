@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `27 Ash Row,` is 11, `Edinburgh.` is 10, `Quire` is 5.
 - The address heading in the visit section is two spans with style="--len:N" (11 and 10 characters), and the footer wordmark has style="--len:5": update the numbers when the text changes.
 - The paper library tabs and panels are linked by ids (pa-tab-1 to pa-panel-1, and so on) and by order to the four photos in the stack; keep the four in step when adding or removing a paper.
@@ -54,11 +54,11 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the menu button does nothing and all four paper panels show under the tabs; the FAQ rows open natively. The enquiry form is a placeholder either way: it sends nothing (with JavaScript it resets and shows a thank-you line) until you connect a form service.
-- Without scroll-driven animation support (Firefox today) and with reduced motion on, the page shows its finished layout with ordinary scrolling: the shelves plate shows only its last photo (Paint & drawing) whichever row is in view and the shelf titles stay grey, the printing steps sit in a two-column grid (one column on phones) and the tiers lie flat. The nav hiding, the paper tabs and the hover fills still work, and in Firefox the opening still rises in on load.
+- Without scroll-driven animation support (older browsers) and with reduced motion on, the page shows its finished layout with ordinary scrolling: the shelves plate shows only its last photo (Paint & drawing) whichever row is in view and the shelf titles stay grey, the printing steps sit in a two-column grid (one column on phones) and the tiers lie flat. The nav hiding, the paper tabs and the hover fills still work, and in older browsers the opening still rises in on load.
 - Counts fixed in CSS by :nth-of-type rules: five shelf rows with five photos and three evening cards (the second and third start lower); a sixth shelf or a fourth card would not move unless those rules get a new entry.
 - The workshop cards show fixed dates in October 2026, already past; the arrival dates are fixed text too.
 - The printing row is held on screen and slides sideways on all screen sizes, which feels long on a phone because the row is wide.
 - Light grey text on white and the lilac accent on pale panels should be checked for contrast after any recolouring.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Quire left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Quire left only in class names.
